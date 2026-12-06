@@ -1,0 +1,4 @@
+# local dev HTTPS certs and secrets
+*.pem
+.env
+.env.*
